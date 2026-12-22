@@ -101,9 +101,9 @@ JavaScript-style strings, `"` and `'`, may also be used instead of `[` pairs.
 
 ::: v-pre
 
-In Handlebars, the values returned by the `{{expression}}` are HTML-escaped. Say, if the expression contains `&`, then
-the returned HTML-escaped output is generated as `&amp;`. If you don't want Handlebars to escape a value, use the
-"triple-stash", `{{{`:
+Handlebars HTML-escapes values written with `{{expression}}`. For example, `&` becomes `&amp;`. To output a value
+without escaping it, use a "triple-stash" (`{{{expression}}}`) or an ampersand (`{{&expression}}`). Only use these forms
+with values you trust.
 
 :::
 
@@ -115,12 +115,7 @@ Pass the special characters to the template
 
 <Example examplePage="/examples/html-escaping.md" show="input" />
 
-::: v-pre
-
-Expressions enclosed by "triple-stash" (`{{{`) produce the raw output. Otherwise, HTML-escaped output is generated as
-below.
-
-:::
+Only the `html-escaped` line contains HTML entities. The `raw` and `ampersand` lines contain the original characters.
 
 <Example examplePage="/examples/html-escaping.md" show="output" />
 
