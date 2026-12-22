@@ -40,7 +40,7 @@ Output will be generated as below
 <Example examplePage="/examples/path-expressions-dot.md" show="output" />
 
 Use `.` to separate property names in new templates. Older templates may use `/` between property names, as shown below.
-This syntax is deprecated.
+This syntax is deprecated, however.
 
 <Example examplePage="/examples/path-expressions-slash.md" show="template" />
 
