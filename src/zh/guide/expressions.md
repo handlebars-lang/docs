@@ -39,7 +39,7 @@ Handlebars 表达式亦可为以句点分隔的路径。
 
 <Example examplePage="/zh/examples/path-expressions-dot.md" show="output" />
 
-Handlebars 同时支持一个已弃用的 `/` 语法，因此你可以将上面的例子这样写：
+请使用 `.` 分隔属性名。一些老的模板可能会使用 `/`（见下），但这种语法已被弃用。
 
 <Example examplePage="/zh/examples/path-expressions-slash.md" show="template" />
 

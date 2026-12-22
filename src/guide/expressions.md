@@ -39,7 +39,8 @@ Output will be generated as below
 
 <Example examplePage="/examples/path-expressions-dot.md" show="output" />
 
-Handlebars also supports a deprecated `/` syntax, so you could write the above template as:
+Use `.` to separate property names in new templates. Older templates may use `/` between property names, as shown below.
+This syntax is deprecated, however.
 
 <Example examplePage="/examples/path-expressions-slash.md" show="template" />
 
