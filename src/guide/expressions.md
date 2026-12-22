@@ -81,6 +81,20 @@ fields via a `this` reference:
 
 :::
 
+### Equal values in nested loops
+
+When nested `each` blocks visit the same string, the inner block does not add another context level. A path such as
+`../this` can then reach past the outer item. Use a [block parameter](block-helpers.html#block-parameters) to refer to
+the outer item by name instead of counting levels.
+
+```handlebars
+{{#each names as |outerName|}}
+  {{#each @root.names}}
+    <p>{{outerName}}: {{this}}</p>
+  {{/each}}
+{{/each}}
+```
+
 ## Literal segments
 
 Identifiers may be any unicode character except for the following:
